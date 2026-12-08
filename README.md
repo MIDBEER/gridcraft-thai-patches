@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/badges/upstream-gridcraft-rust-3261ec.svg)-000000?style=flat-square&logo=rust&logoColor=white" alt="Upstream: GridCraft, written in Rust" />
+  <img src="docs/images/badges/upstream-gridcraft-in-rust.svg" alt="Upstream: GridCraft, written in Rust" />
   <img src="docs/images/badges/repro-python-openpyxl-3776ab-a77d4a.svg" alt="Reproduction scripts: Python and openpyxl" />
   <img src="docs/images/badges/license-mit-apache-2-0-64748b-6aa1fe.svg" alt="License: MIT or Apache-2.0" />
 </p>
