@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="docs/images/banner.png" alt="GridCraft Thai Patches — tracking and fixing Thai-language bugs in GridCraft" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Upstream-GridCraft_(Rust)-000000?style=flat-square&logo=rust&logoColor=white" alt="Upstream: GridCraft, written in Rust" />
+  <img src="https://img.shields.io/badge/Repro-Python_%7C_openpyxl-3776AB?style=flat-square&logo=python&logoColor=white" alt="Reproduction scripts: Python and openpyxl" />
+  <img src="https://img.shields.io/badge/License-MIT_%7C_Apache--2.0-64748B?style=flat-square" alt="License: MIT or Apache-2.0" />
+</p>
+
 # GridCraft Thai patches (unofficial)
 
 Patches, reproduction workbooks and notes for **Thai-language bugs in
@@ -30,7 +40,7 @@ test* workflow below produces a before/after pair; once someone has looked at it
 
 | Patch | Fixes | State |
 |-------|-------|-------|
-| `0001-script-fallback-faces-sit-on-the-baseline` | digits floating above Thai/CJK text (#502, #1265) | drafted from source reading, **not yet compiled or run**. The workflows below are written but have not run either |
+| `0001-script-fallback-faces-sit-on-the-baseline` | digits floating above Thai/CJK text (#502, #1265) | drafted from source reading, **not yet compiled or run**. The workflows below are written but have not completed a run yet |
 
 Everything else in `BUGS-TH.md` is open for anyone to pick up. Unbuilt patches are marked as such; please
 do not assume a patch works until someone has built it and looked at the result.
