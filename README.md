@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Upstream-GridCraft_(Rust)-000000?style=flat-square&logo=rust&logoColor=white" alt="Upstream: GridCraft, written in Rust" />
-  <img src="https://img.shields.io/badge/Repro-Python_%7C_openpyxl-3776AB?style=flat-square&logo=python&logoColor=white" alt="Reproduction scripts: Python and openpyxl" />
-  <img src="https://img.shields.io/badge/License-MIT_%7C_Apache--2.0-64748B?style=flat-square" alt="License: MIT or Apache-2.0" />
+  <img src="docs/images/badges/upstream-gridcraft-rust-3261ec.svg)-000000?style=flat-square&logo=rust&logoColor=white" alt="Upstream: GridCraft, written in Rust" />
+  <img src="docs/images/badges/repro-python-openpyxl-3776ab-a77d4a.svg" alt="Reproduction scripts: Python and openpyxl" />
+  <img src="docs/images/badges/license-mit-apache-2-0-64748b-6aa1fe.svg" alt="License: MIT or Apache-2.0" />
 </p>
 
 # GridCraft Thai patches (unofficial)
